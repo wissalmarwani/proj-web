@@ -373,9 +373,3 @@ body {
 6. **Espacement Propre:** Remplissage/écarts cohérents partout
 
 ---
-
-## Tailles de Fichiers
-
-- **HTML:** ~60 lignes
-- **CSS:** ~170 lignes
-- **Total:** ~230 lignes de code propre et maintenable
