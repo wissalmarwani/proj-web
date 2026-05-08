@@ -24,8 +24,8 @@
       </nav>
 
       <div class="nav-actions">
-        <button class="cart-btn">🛒</button>
-        <button class="contact-btn">Contact Us</button>
+        <button class="cart-btn">🛒 (0)</button>
+        <button class="contact-btn" onclick="document.getElementById('contactModal').style.display='block'">Contact Us</button>
       </div>
     </div>
   </header>
@@ -35,36 +35,96 @@
     <section class="hero" id="home">
       <div class="container hero-content">
         <div class="hero-left">
-          <p class="hero-subtitle">WELCOME TO OUR RESTAURANT</p>
+          <p class="hero-subtitle">🍽️ BIENVENUE À FLAVOURS</p>
           <h1>
-            Your <span>Go-To</span> Spot<br />
-            For Great <span>Food</span><br />
-            And <span>Good Times</span>
+            Fresh & <span>Delicious</span> Food<br />
+            Delivered <span>Fast</span>
           </h1>
-          <p class="hero-description">Join Us for Delicious Meals and Memorable Moments!</p>
-          <button class="btn-primary">Order Now</button>
+          <p class="hero-description">Repas sains préparés avec des ingrédients frais chaque jour. Rejoignez-nous pour une expérience culinaire inoubliable!</p>
+          <div class="hero-buttons">
+            <button class="btn-primary" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">Commander Maintenant</button>
+            <button class="btn-secondary">Voir le Menu</button>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <h3>4000+</h3>
+              <p>Clients Satisfaits</p>
+            </div>
+            <div class="stat">
+              <h3>50+</h3>
+              <p>Plats Délicieux</p>
+            </div>
+            <div class="stat">
+              <h3>30 min</h3>
+              <p>Livraison Rapide</p>
+            </div>
+          </div>
         </div>
 
         <div class="hero-right">
           <div class="hero-image-main">
-            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=400&q=80" alt="Main dish" />
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80" alt="Fresh delicious food" />
           </div>
-          
-          <div class="hero-cards">
-            <div class="hero-card">
-              <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=100&q=80" alt="Salad Special" />
-              <div class="card-info">
-                <h4>Salad Special</h4>
-                <span class="rating">⭐ 5.0</span>
-              </div>
-            </div>
+        </div>
+      </div>
+    </section>
 
-            <div class="hero-card">
-              <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=100&q=80" alt="Good for Health" />
-              <div class="card-info">
-                <h4>Good For<br />Health</h4>
-                <span class="rating">⭐ 5.0</span>
-              </div>
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us">
+      <div class="container">
+        <h2>Pourquoi Choisir <span>Flavours?</span></h2>
+        <div class="reasons-grid">
+          <div class="reason-card">
+            <div class="reason-icon">🌿</div>
+            <h3>Ingrédients Frais</h3>
+            <p>Nous utilisons uniquement les meilleures ingrédients frais et biologiques pour préparer vos plats</p>
+          </div>
+          <div class="reason-card">
+            <div class="reason-icon">⚡</div>
+            <h3>Livraison Rapide</h3>
+            <p>Votre commande est livrée chaud et frais en moins de 30 minutes directement à votre porte</p>
+          </div>
+          <div class="reason-card">
+            <div class="reason-icon">👨‍🍳</div>
+            <h3>Meilleurs Chefs</h3>
+            <p>Notre équipe de chefs expérimentés prépare chaque plat avec passion et expertise</p>
+          </div>
+          <div class="reason-card">
+            <div class="reason-icon">❤️</div>
+            <h3>Cuisine Saine</h3>
+            <p>Tous nos plats sont préparés selon les principes de nutrition équilibrée et alimentation saine</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+      <div class="container">
+        <h2>Ce Que Disent <span>Nos Clients</span></h2>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p>"La meilleure nourriture que j'ai jamais goûtée! Les saveurs sont incroyables et la livraison est très rapide."</p>
+            <div class="testimonial-author">
+              <strong>Ahmed Ben Ali</strong>
+              <span>Tunis</span>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p>"Service exceptionnel! Les plats sont préparés avec beaucoup de soin et l'équipe est très professionnelle."</p>
+            <div class="testimonial-author">
+              <strong>Fatima Medina</strong>
+              <span>Sousse</span>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p>"Je commande chez Flavours au moins 2 fois par semaine. C'est devenu mon restaurant préféré!"</p>
+            <div class="testimonial-author">
+              <strong>Mohamed Sakhr</strong>
+              <span>Sfax</span>
             </div>
           </div>
         </div>
@@ -80,36 +140,181 @@
         </div>
 
         <div class="menu-grid">
-          <article class="food-card">
-            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=500&q=80" alt="Noodle Dish" />
-            <h3>Product Name Here</h3>
-            <p class="price">$19.99 <del>$10.99</del></p>
-            <button>Order Now</button>
-          </article>
+          <!-- Produits chargés dynamiquement par JavaScript -->
+        </div>
+      </div>
+    </section>
 
-          <article class="food-card">
-            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=80" alt="Burger" />
-            <h3>Product Name Here</h3>
-            <p class="price">$19.99 <del>$10.99</del></p>
-            <button>Order Now</button>
-          </article>
-
-          <article class="food-card">
-            <img src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=500&q=80" alt="Burger Combo" />
-            <h3>Product Name Here</h3>
-            <p class="price">$19.99 <del>$10.99</del></p>
-            <button>Order Now</button>
-          </article>
-
-          <article class="food-card">
-            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=500&q=80" alt="Grilled Dish" />
-            <h3>Product Name Here</h3>
-            <p class="price">$19.99 <del>$10.99</del></p>
-            <button>Order Now</button>
-          </article>
+    <!-- Best Sellers Section -->
+    <section class="best-sellers">
+      <div class="container">
+        <h2>Nos <span>Meilleures Ventes</span></h2>
+        <div class="sellers-grid">
+          <div class="seller-card">
+            <div class="badge">⭐ N°1</div>
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=300&q=80" alt="Chef's Special" />
+            <h3>Chef's Special</h3>
+            <p>Le plat signature de notre chef avec des saveurs uniques</p>
+            <span class="price">$24.99</span>
+            <button class="btn-small">Ajouter au Panier</button>
+          </div>
+          <div class="seller-card">
+            <div class="badge">🔥 Populaire</div>
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=300&q=80" alt="Burger Premium" />
+            <h3>Burger Premium</h3>
+            <p>Burger savoureux avec viande premium et légumes frais</p>
+            <span class="price">$18.99</span>
+            <button class="btn-small">Ajouter au Panier</button>
+          </div>
+          <div class="seller-card">
+            <div class="badge">💚 Sain</div>
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=300&q=80" alt="Salade Bio" />
+            <h3>Salade Bio Premium</h3>
+            <p>Salade fraîche et équilibrée avec légumes bio certifiés</p>
+            <span class="price">$15.99</span>
+            <button class="btn-small">Ajouter au Panier</button>
+          </div>
         </div>
       </div>
     </section>
   </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- About Section -->
+          <div class="footer-section">
+            <h3>À Propos de Flavours</h3>
+            <p>Flavours Restaurant est un établissement de qualité offrant les meilleurs plats préparés avec amour et expertise culinaire depuis 2015.</p>
+            <div class="social-links">
+              <a href="#" title="Facebook">f</a>
+              <a href="#" title="Instagram">📷</a>
+              <a href="#" title="Twitter">𝕏</a>
+              <a href="#" title="WhatsApp">💬</a>
+            </div>
+          </div>
+
+          <!-- Hours Section -->
+          <div class="footer-section">
+            <h3>Horaires</h3>
+            <ul>
+              <li><strong>Lundi - Vendredi:</strong> 9h00 - 23h00</li>
+              <li><strong>Samedi:</strong> 10h00 - 00h00</li>
+              <li><strong>Dimanche:</strong> 11h00 - 22h00</li>
+              <li><strong>Jours Fériés:</strong> 12h00 - 21h00</li>
+            </ul>
+          </div>
+
+          <!-- Contact Section -->
+          <div class="footer-section">
+            <h3>Nous Contacter</h3>
+            <ul>
+              <li>📞 <strong>Téléphone:</strong> +216 71 234 567</li>
+              <li>📱 <strong>WhatsApp:</strong> +216 95 123 456</li>
+              <li>📧 <strong>Email:</strong> info@flavours.tn</li>
+              <li>📍 <strong>Adresse:</strong> Rue de la Liberté, Tunis 1000, Tunisie</li>
+            </ul>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="footer-section">
+            <h3>Liens Rapides</h3>
+            <ul>
+              <li><a href="#home">Accueil</a></li>
+              <li><a href="#products">Menu</a></li>
+              <li><a href="#contact">Contact</a></li>
+              <li><a href="#">Réservations</a></li>
+              <li><a href="#">Politique de Confidentialité</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 Flavours Restaurant. Tous droits réservés. | Préparé avec ❤️ pour vous</p>
+          <div class="payment-methods">
+            <span>Nous acceptons:</span>
+            <span>💳 Carte Bancaire</span>
+            <span>📱 Mobile Money</span>
+            <span>💰 Espèces</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+       MODALS
+       ============================================ -->
+
+  <!-- Modal Panier -->
+  <div id="cartModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Votre Panier</h2>
+        <button id="closeCartBtn" class="close-btn">&times;</button>
+      </div>
+      <div id="cartItems" class="cart-items-container">
+        <p>Panier vide</p>
+      </div>
+      <div class="modal-footer">
+        <p class="cart-total">Total: $<span id="cartTotal">0.00</span></p>
+        <button id="checkoutBtn" class="btn-primary">Procéder au Paiement</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Checkout -->
+  <div id="checkoutModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Finaliser la Commande</h2>
+        <button id="closeCheckoutBtn" class="close-btn">&times;</button>
+      </div>
+      <form class="checkout-form">
+        <div class="form-group">
+          <label for="customerName">Nom Complet</label>
+          <input type="text" id="customerName" required>
+        </div>
+        <div class="form-group">
+          <label for="customerEmail">Email</label>
+          <input type="email" id="customerEmail" required>
+        </div>
+        <div class="form-summary">
+          <h4>Résumé</h4>
+          <p>Total à payer: <strong>$<span id="checkoutTotal">0.00</span></strong></p>
+        </div>
+      </form>
+      <div class="modal-footer">
+        <button id="submitOrderBtn" class="btn-primary">Confirmer la Commande</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Contact -->
+  <div id="contactModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Nous Contacter</h2>
+        <button class="close-btn" onclick="document.getElementById('contactModal').style.display='none'">&times;</button>
+      </div>
+      <form id="contactForm" class="contact-form">
+        <div class="form-group">
+          <label for="contactName">Nom</label>
+          <input type="text" id="contactName" required>
+        </div>
+        <div class="form-group">
+          <label for="contactEmail">Email</label>
+          <input type="email" id="contactEmail" required>
+        </div>
+        <div class="form-group">
+          <label for="contactMessage">Message</label>
+          <textarea id="contactMessage" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Envoyer</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
